@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chiranjeet Sen &amp; Champaklata Biswas – Wedding Invitation</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&display=swap">
+<style>
+:root{--bg:#5a0008;--bg2:#2e0004;--gold:#f0c06a;--gold2:#c8963c;--cream:#fbe8c8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#5a0008;--bg2:#2e0004}}
+:root[data-theme="dark"]{--bg:#5a0008;--bg2:#2e0004}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:radial-gradient(ellipse at top,var(--bg),var(--bg2) 80%) fixed;color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;text-align:center;overflow-x:hidden;min-height:100vh}
+#cover{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at top,#7a3b1a,#4a0008 70%);transition:opacity .8s,visibility .8s}
+#cover.hide{opacity:0;visibility:hidden}
+.card{width:min(86vw,360px);padding:38px 22px 34px;border:1px solid var(--gold2);border-radius:10px;background:linear-gradient(#7a0010,#4d0009);box-shadow:0 20px 60px #0008,inset 0 0 40px #0006}
+.heart{width:64px;height:64px;border-radius:50%;background:var(--gold);color:#6b1020;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 26px}
+.c-name{font-family:'Cinzel',serif;font-size:21px;letter-spacing:1px;line-height:1.35;color:var(--gold)}
+.amp{font-family:'Great Vibes',cursive;font-size:30px;color:var(--gold2);margin:8px 0}
+.c-date{font-size:21px;margin:18px 0 10px;color:var(--cream)}
+.btn{display:inline-block;font-family:'Cinzel',serif;font-size:14px;letter-spacing:2px;background:var(--gold);color:#5a0008;border:0;border-radius:30px;padding:13px 30px;text-decoration:none;cursor:pointer;margin-top:14px;box-shadow:0 0 22px #f0c06a55}
+.btn.line{background:transparent;color:var(--gold);border:1px solid var(--gold2);box-shadow:none}
+main{max-width:520px;margin:0 auto;padding:30px 22px 60px}
+.om{font-size:58px;line-height:1.1;color:var(--gold);margin-top:10px}
+.ganesh{font-family:'Cinzel',serif;font-size:17px;letter-spacing:3px;margin:12px 0 34px;color:var(--cream)}
+.small{font-family:'Cinzel',serif;font-size:13px;letter-spacing:5px;color:var(--cream)}
+.names{margin:20px 0 6px}
+.names .n{font-family:'Great Vibes',cursive;font-size:clamp(40px,12vw,56px);line-height:1.3;color:var(--gold);display:block;margin:6px 0}
+.names .a{font-size:30px;color:var(--gold2);display:block;margin:4px 0}
+.div{display:flex;align-items:center;gap:10px;margin:34px auto;max-width:300px;color:var(--gold2)}
+.div:before,.div:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent)}
+.parents{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start;margin:30px 0}
+.parents h4{font-family:'Cinzel',serif;font-size:11px;letter-spacing:2px;font-weight:500;color:var(--cream);margin-bottom:8px}
+.parents b{display:block;font-family:'Cinzel',serif;font-size:13px;line-height:1.5;margin-bottom:5px;color:var(--gold)}
+.parents i{font-style:normal;font-size:14px;letter-spacing:2px;color:var(--cream)}
+.mid{color:var(--gold2);font-size:26px;align-self:center}
+.announce{font-family:'Cinzel',serif;font-size:15px;letter-spacing:2px;line-height:1.9;color:var(--gold)}
+.ev{margin:34px 0}
+.ev h3{font-family:'Cinzel',serif;font-size:22px;letter-spacing:3px;color:var(--gold)}
+.ev .v{font-size:19px;letter-spacing:1px;margin:6px 0 10px;color:var(--cream);text-transform:uppercase}
+.when{display:flex;justify-content:center;align-items:center;gap:16px;font-size:20px}
+.when .big{font-size:52px;line-height:1;color:var(--gold)}
+.when .mo{text-align:left;border-left:1px solid var(--gold2);padding-left:14px;line-height:1.3}
+.t{font-size:19px;letter-spacing:2px;margin-bottom:6px;color:var(--cream)}
+h2{font-family:'Cinzel',serif;font-size:21px;letter-spacing:3px;margin-bottom:14px}
+.cd{display:flex;justify-content:center;gap:10px;margin:14px 0}
+.cd div{min-width:64px;padding:10px 4px;border:1px solid var(--gold2);border-radius:8px;background:#0003}
+.cd b{display:block;font-family:'Cinzel',serif;font-size:24px}
+.cd span{font-size:12px;letter-spacing:2px;color:var(--cream)}
+.cal{border:1px solid var(--gold2);outline:1px solid var(--gold2);outline-offset:5px;border-radius:4px;padding:16px 10px;margin:20px 8px;background:#0002}
+.cal h3{font-family:'Cinzel',serif;font-size:17px;margin-bottom:10px}
+.g{display:grid;grid-template-columns:repeat(7,1fr);gap:6px 0;font-size:17px;color:var(--cream)}
+.g .h{font-size:13px;color:var(--gold2)}
+.g .on{background:var(--gold);color:#5a0008;border-radius:50%;font-weight:600;width:30px;height:30px;line-height:30px;margin:auto}
+.sch{display:grid;gap:16px;max-width:300px;margin:14px auto;text-align:left}
+.sch div{display:grid;grid-template-columns:78px 14px 1fr;gap:12px;align-items:center;font-size:19px}
+.sch i{width:10px;height:10px;border-radius:50%;background:var(--gold)}
+input,textarea{width:100%;background:transparent;border:1px solid var(--gold2);border-radius:8px;padding:13px;color:var(--cream);font:inherit;font-size:17px;margin-bottom:12px}
+input::placeholder,textarea::placeholder{color:#f0c06a99}
+.note{font-size:18px;line-height:2;margin-top:30px;color:var(--cream)}
+.foot{margin-top:26px;font-size:14px;color:var(--gold2)}
+.fl{position:fixed;top:-30px;z-index:60;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(360deg);opacity:.2}}
+.deco{font-size:30px;letter-spacing:6px;margin:14px 0;filter:drop-shadow(0 0 8px #f0c06a66)}
+.deco.big{font-size:38px}
+.side{position:fixed;bottom:0;z-index:1;pointer-events:none;font-size:74px;line-height:.9;opacity:.85}
+.side.l{left:-14px}.side.r{right:-14px;transform:scaleX(-1)}
+.glow{animation:glow 2.4s ease-in-out infinite alternate;display:inline-block}
+@keyframes glow{from{transform:scale(1);opacity:.8}to{transform:scale(1.15);opacity:1}}
+main{position:relative;z-index:2}
+#rp{display:none;margin-top:18px}
+#rp select{width:100%;background:#3a0006;border:1px solid var(--gold2);border-radius:8px;padding:13px;color:var(--cream);font:inherit;font-size:17px;margin-bottom:12px}
+#thx{display:none;margin-top:18px;font-size:21px;color:var(--cream);line-height:1.6}
+@media (prefers-reduced-motion:reduce){.fl,.glow{display:none}}
+</style>
+</head>
+<body>
+
+<div id="cover">
+  <div class="card">
+    <div class="heart">♥</div>
+    <div class="c-name">CHIRANJEET SEN</div>
+    <div class="amp">&amp;</div>
+    <div class="c-name">CHAMPAKLATA BISWAS</div>
+    <div class="div" style="margin:16px auto">✦</div>
+    <div class="c-date">December 16, 2026</div>
+    <div class="c-date" style="font-size:18px;margin-top:0">Cordially Invites</div>
+    <button class="btn" id="open">OPEN</button>
+  </div>
+</div>
+
+<main>
+  <div class="deco">🍃🌺🌿🪔🌿🌺🍃</div>
+  <div class="om">ॐ</div>
+  <div class="ganesh">Om Shree Ganeshaya Namaha</div>
+
+  <div class="small">SAVE THE DATE</div>
+  <div class="names"><span class="n">Chiranjeet Sen</span><span class="a">&amp;</span><span class="n">Champaklata Biswas</span></div>
+
+  <div class="deco"><span class="glow">🪔</span>🌸🌺🌸<span class="glow">🪔</span></div>
+
+  <div class="parents">
+    <div><h4>SHRI &amp; SMTI</h4><b>CHITTRANJAN SEN</b><b>LATE REETA RANI SEN</b><i>DHANNIKHADI</i></div>
+    <div class="mid">❦</div>
+    <div><h4>SHRI &amp; SMTI</h4><b>HAREKRISHNA BISWAS</b><b>PARAMITA BISWAS</b><i>WANDOOR</i></div>
+  </div>
+
+  <p class="announce">WE JOYFULLY ANNOUNCE<br>THE WEDDING OF OUR CHILDREN</p>
+  <div class="names"><span class="n">Chiranjeet Sen</span><span class="a">&amp;</span><span class="n">Champaklata Biswas</span></div>
+
+  <section class="ev"><h3>HALDI</h3><div class="v">Venue : At Residence</div><div class="t">AT 9:00 AM · SUNDAY</div>
+    <div class="when"><span class="big">13</span><span class="mo">DECEMBER<br>2026</span></div></section>
+
+  <section class="ev"><h3>WEDDING</h3><div class="v">Venue : At Wandoor<br>Community Hall</div><div class="t">AT 6:00 PM · SUNDAY</div>
+    <div class="when"><span class="big">13</span><span class="mo">DECEMBER<br>2026</span></div></section>
+
+  <section class="ev"><h3>RECEPTION</h3><div class="v">Venue : At Hindi<br>Sahitya Kala Parishad,<br>Light House</div><div class="t">AT 11 AM TO 3:30 PM · WEDNESDAY</div>
+    <div class="when"><span class="big">16</span><span class="mo">DECEMBER<br>2026</span></div></section>
+
+  <div class="div">❖</div>
+
+  <h2>RECEPTION INFO</h2>
+  <p class="t">THE RECEPTION WILL TAKE PLACE AT:</p>
+  <p class="t" style="font-size:22px;color:var(--gold)">11 AM TO 3:30 PM · WEDNESDAY, 16 DECEMBER 2026</p>
+  <div class="small" style="margin-top:22px;line-height:1.8">COUNTDOWN TO<br>13 DECEMBER, 7:00 PM</div>
+  <div class="cd" id="cd"><div><b>--</b><span>DAYS</span></div><div><b>--</b><span>HRS</span></div><div><b>--</b><span>MIN</span></div><div><b>--</b><span>SEC</span></div></div>
+
+  <div class="cal">
+    <h3>December 2026</h3>
+    <div class="g" id="grid"></div>
+  </div>
+  <a class="btn line" id="addcal" target="_blank" rel="noopener" href="#">ADD TO CALENDAR</a>
+
+  <div class="div">❖</div>
+  <button class="btn" id="rsvp">CONFIRM ATTENDANCE</button>
+  <div id="rp">
+    <input id="rn" placeholder="Your name*">
+    <select id="rg"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 or more guests</option></select>
+    <button class="btn" id="ryes">YES, WE WILL ATTEND</button>
+  </div>
+  <div id="thx"></div>
+
+  <div class="div">❖</div>
+  <h2>WEDDING RECEPTION VENUE</h2>
+  <p class="t">HINDI SAHITYA KALA PARISHAD</p>
+  <a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hindi+Sahitya+Kala+Parishad+Light+House">OPEN IN MAPS</a><br>
+  <a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Hindi+Sahitya+Kala+Parishad+Light+House">GET DIRECTIONS</a>
+
+  <div class="div">❖</div>
+  <h2>WEDDING DAY SCHEDULE</h2>
+  <div class="sch"><div><span>7:00 PM</span><i></i><span>Welcome</span></div><div><span>8:00 PM</span><i></i><span>Dinner</span></div><div><span>9:00 PM</span><i></i><span>Vivaah Vidhi</span></div></div>
+
+  <div class="div">❖</div>
+  <h2>GUESTBOOK</h2>
+  <input id="gn" placeholder="Enter your name*">
+  <textarea id="gw" rows="4" placeholder="Enter your wishes*"></textarea>
+  <a class="btn" id="send" href="#">SEND WISHES</a>
+
+  <p class="note">Your presence would be the greatest gift we could receive.<br>आपकी उपस्थिति ही हमारे लिए सबसे बड़ा उपहार होगी।<br>আপনাদের উপস্থিতিই আমাদের জন্য সবচেয়ে বড় উপহার হবে</p>
+  <br><button class="btn" id="share">SHARE THIS INVITATION</button>
+  <div class="deco big">🌿🌸🪔🌺🪔🌸🌿</div>
+  <p class="foot">♡ With love, the Sen &amp; Biswas families</p>
+</main>
+<div class="side l">🌿<br>🌺<br>🪔</div><div class="side r">🌿<br>🌺<br>🪔</div>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  // Cover / falling flowers
+  function flowers(n){for(var i=0;i<n;i++){var f=document.createElement('div');f.className='fl';f.textContent=['✿','❀','✾'][i%3];
+    f.style.left=Math.random()*100+'vw';f.style.fontSize=(14+Math.random()*16)+'px';f.style.color=['#f0c06a','#e04a5a','#fbe8c8'][i%3];
+    f.style.animationDuration=(3+Math.random()*3)+'s';f.style.animationDelay=(Math.random()*1.2)+'s';document.body.appendChild(f);
+    setTimeout(function(x){return function(){x.remove()}}(f),7000)}}
+  $('open').onclick=function(){$('cover').classList.add('hide');flowers(40);window.scrollTo(0,0)};
+  // Countdown to 13 Dec 2026, 7:00 PM
+  var target=new Date(2026,11,13,19,0,0);
+  function tick(){var d=Math.max(0,target-new Date()),s=Math.floor(d/1000),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],b=$('cd').getElementsByTagName('b');
+    for(var i=0;i<4;i++)b[i].textContent=String(v[i]).padStart(2,'0')}
+  tick();setInterval(tick,1000);
+  // Calendar grid (Dec 2026 starts on Tuesday)
+  var g='',h=['Mo','Tu','We','Th','Fr','Sa','Su'];
+  h.forEach(function(x){g+='<div class="h">'+x+'</div>'});
+  for(var i=0;i<1;i++)g+='<div></div>';
+  for(var d=1;d<=31;d++)g+=(d===13||d===16)?'<div><div class="on">'+d+'</div></div>':'<div>'+d+'</div>';
+  $('grid').innerHTML=g;
+  // Add to calendar (Google Calendar link: reception 11:00–15:30 on 16 Dec 2026)
+  $('addcal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Wedding Reception – Chiranjeet & Champaklata')+'&dates=20261216T110000/20261216T153000&location='+encodeURIComponent('Hindi Sahitya Kala Parishad, Light House')+'&details='+encodeURIComponent('Reception 11 AM to 3:30 PM');
+  var url=location.href.split('#')[0];
+  function wa(t){return 'https://wa.me/?text='+encodeURIComponent(t)}
+  function thanks(n,c){$('rp').style.display='none';$('rsvp').style.display='none';var t=$('thx');t.style.display='block';t.textContent='🙏 Thank you, '+n+'! Your attendance is confirmed for '+c+(c==='1'?' guest':' guests')+'. We look forward to celebrating with you.'}
+  try{var sv=JSON.parse(localStorage.getItem('rsvp')||'null');if(sv)thanks(sv.n,sv.c)}catch(e){}
+  $('rsvp').onclick=function(){$('rp').style.display='block';this.style.display='none'};
+  $('ryes').onclick=function(){var n=$('rn').value.trim();if(!n){alert('Please enter your name.');return}var c=$('rg').value;try{localStorage.setItem('rsvp',JSON.stringify({n:n,c:c}))}catch(e){}thanks(n,c)};
+  $('send').onclick=function(e){var n=$('gn').value.trim(),w=$('gw').value.trim();
+    if(!n||!w){e.preventDefault();alert('Please enter your name and wishes.');return}
+    this.href=wa('Wishes for Chiranjeet & Champaklata from '+n+': '+w);this.target='_blank'};
+  $('share').onclick=function(){var t='ॐ You are cordially invited to the wedding of Chiranjeet Sen & Champaklata Biswas – Reception on 16 December 2026, 11 AM to 3:30 PM.';
+    if(navigator.share){navigator.share({title:document.title,text:t,url:url}).catch(function(){})}
+    else{window.open(wa(t+' '+url),'_blank')}};
+})();
+</script>
+</body>
+</html>
